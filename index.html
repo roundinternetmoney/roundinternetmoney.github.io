@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Round Internet Money Inc.</title>
-  <meta name="description" content="Round Internet Money Inc. — Independent EVM systems, Go/Rust infrastructure, and smart-contract security engineering in Victoria, BC.">
+  <meta name="description" content="Round Internet Money Inc. — Independent Go systems, low-latency market-data tooling, and EVM infrastructure in Victoria, BC.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
     :root {
@@ -147,13 +147,6 @@
       font-size: 14.5px;
     }
     .project p:last-child { margin-bottom: 0; }
-    .meta-note {
-      font-size: 13px;
-      color: var(--subtle);
-      border-top: 1px solid var(--border);
-      padding-top: 8px;
-      margin-top: 10px;
-    }
 
     table.info {
       width: 100%;
@@ -224,59 +217,45 @@
         <h1>Round Internet Money Inc.</h1>
         <p>
           Independent software engineering company in Victoria, British Columbia.
-          Most of our work is in EVM execution systems, smart-contract security research,
-          and low-latency Go and Rust infrastructure.
+          We build Go tooling, low-latency market-data transport, and EVM backend systems.
         </p>
       </div>
     </div>
 
     <section id="work">
       <div class="container">
-        <h2>Engineering &amp; Research</h2>
+        <h2>Engineering &amp; Tooling</h2>
 
         <div class="project">
           <div class="project-head">
-            <h3>EVM Node Extensions &amp; Market Indexing</h3>
-            <span class="status">Rust &middot; reth ExEx</span>
+            <h3>Go Exchange Clients &amp; Execution Tooling</h3>
+            <span class="status">Go &middot; EIP-712 &middot; WebSockets</span>
           </div>
           <p>
-            Custom Ethereum execution extensions written in Rust that read state and market events
-            directly from local node block data instead of external RPC polling.
+            Lightweight REST, SSE, and WebSocket SDKs in Go with EIP-191/712 request signing,
+            concurrent batch execution, and minimal external dependencies.
           </p>
         </div>
 
         <div class="project">
           <div class="project-head">
-            <h3>Smart-Contract Security &amp; Verification</h3>
+            <h3>Low-Latency Market Data &amp; Schemas</h3>
+            <span class="status">Go &middot; Protobuf &middot; NATS &middot; Linux</span>
+          </div>
+          <p>
+            Versioned Protobuf schemas published on the Buf Schema Registry, NATS/IPC feeds,
+            endpoint latency benchmarking, and trimmed Linux networking setups.
+          </p>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <h3>EVM Contracts, Security &amp; Verification</h3>
             <span class="status">Solidity &middot; Foundry &middot; Python</span>
           </div>
           <p>
-            Defensive EVM exploit cataloging, Foundry invariant harnesses, and reproducible
-            source-to-bytecode verification tools for checking deployed contracts against upstream source.
-          </p>
-        </div>
-
-        <div class="project">
-          <div class="project-head">
-            <h3>Exchange SDKs, Schemas &amp; Transport</h3>
-            <span class="status">Go &middot; Rust &middot; Protobuf &middot; NATS</span>
-          </div>
-          <p>
-            Open-source Go REST/WebSocket clients with EIP-712 signing, versioned Protobuf market-data
-            schemas on the Buf Schema Registry, lock-free shared-memory IPC, and minimal Linux
-            <code>io_uring</code> appliances.
-          </p>
-        </div>
-
-        <div class="project">
-          <div class="project-head">
-            <h3>Other Software</h3>
-            <span class="status">Internal &amp; Private Staging</span>
-          </div>
-          <p>
-            Internal CLI workflow tooling and a small private-staging document-assembly prototype
-            for British Columbia electronic wills under WESA (software only; not legal advice and
-            not open to the public).
+            Defensive smart-contract security research, Foundry test harnesses, EIP-7702 account
+            patterns, and reproducible source-to-bytecode verification scripts.
           </p>
         </div>
       </div>
