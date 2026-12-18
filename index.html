@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Round Internet Money Inc. — Software Systems &amp; Regulated Workflows</title>
-  <meta name="description" content="Round Internet Money Inc. is a Canadian software engineering corporation based in Victoria, British Columbia, building reliable infrastructure, developer tooling, and structured workflow software.">
+  <title>Round Internet Money Inc.</title>
+  <meta name="description" content="Round Internet Money Inc. — Independent EVM systems, Go/Rust infrastructure, and smart-contract security engineering in Victoria, BC.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
     :root {
@@ -17,7 +17,6 @@
       --surface:  #ffffff;
       --bg:       #f9f9f9;
       --border:   #d5dde6;
-      --border-strong: #b8c6d6;
       --text:     #111827;
       --muted:    #4b5563;
       --subtle:   #6b7280;
@@ -26,13 +25,12 @@
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
       font-family: var(--sans);
-      font-size: 16px;
+      font-size: 15.5px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
@@ -41,12 +39,11 @@
     a:hover { text-decoration: underline; }
 
     .container {
-      max-width: 960px;
+      max-width: 820px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    /* Header */
     header {
       background: var(--navy-900);
       color: #ffffff;
@@ -56,269 +53,148 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding: 18px 0;
+      gap: 16px;
+      padding: 16px 0;
       flex-wrap: wrap;
     }
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       color: #ffffff;
       text-decoration: none;
     }
     .brand:hover { text-decoration: none; }
     .brand-name {
       font-weight: 700;
-      font-size: 15px;
-      letter-spacing: 0.06em;
+      font-size: 14.5px;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
-    }
-    .brand-sub {
-      display: block;
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--navy-100);
-      letter-spacing: 0.03em;
     }
     nav {
       display: flex;
-      gap: 22px;
+      gap: 20px;
       flex-wrap: wrap;
     }
     nav a {
       color: var(--navy-100);
       font-size: 14px;
-      font-weight: 500;
     }
-    nav a:hover {
-      color: #ffffff;
-      text-decoration: underline;
-    }
+    nav a:hover { color: #ffffff; }
 
-    /* Hero */
-    .hero {
+    .intro {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 56px 0 48px;
+      padding: 44px 0 36px;
     }
-    .eyebrow {
-      font-family: var(--mono);
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--navy-700);
+    .intro h1 {
       margin: 0 0 12px;
-    }
-    .hero h1 {
-      margin: 0 0 18px;
-      font-size: clamp(28px, 4vw, 38px);
-      line-height: 1.2;
+      font-size: 26px;
+      line-height: 1.25;
       color: var(--navy-950);
-      max-width: 760px;
-      letter-spacing: -0.015em;
     }
-    .hero p {
-      margin: 0 0 28px;
-      font-size: 17px;
+    .intro p {
+      margin: 0;
       color: var(--muted);
-      max-width: 720px;
+      max-width: 680px;
     }
-    .meta-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      border: 1px solid var(--border);
-      background: var(--bg);
+
+    section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--border);
     }
-    .meta-cell {
-      padding: 14px 16px;
-      border-right: 1px solid var(--border);
-    }
-    .meta-cell:last-child { border-right: none; }
-    .meta-label {
-      display: block;
+    h2 {
+      margin: 0 0 16px;
+      font-size: 13.5px;
       font-family: var(--mono);
-      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--subtle);
-      margin-bottom: 4px;
-    }
-    .meta-value {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--navy-900);
+      color: var(--navy-800);
     }
 
-    /* Sections */
-    section {
-      padding: 48px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .section-header {
-      margin-bottom: 24px;
-    }
-    .section-header h2 {
-      margin: 0 0 6px;
-      font-size: 22px;
-      color: var(--navy-900);
-      letter-spacing: -0.01em;
-    }
-    .section-header p {
-      margin: 0;
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    /* Cards / Panels */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 20px;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 18px;
-    }
-    .panel {
+    .project {
       background: var(--surface);
       border: 1px solid var(--border);
-      padding: 22px 24px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
     }
-    .panel-featured {
-      border-left: 4px solid var(--navy-700);
-      grid-column: 1 / -1;
-    }
-    .panel-top {
+    .project:last-child { margin-bottom: 0; }
+    .project-head {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
-    .panel h3 {
+    .project h3 {
       margin: 0;
-      font-size: 18px;
+      font-size: 16.5px;
       color: var(--navy-950);
     }
-    .badge {
-      display: inline-block;
+    .status {
       font-family: var(--mono);
       font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 3px 8px;
-      background: var(--navy-50);
       color: var(--navy-800);
+      background: var(--navy-50);
       border: 1px solid var(--navy-100);
+      padding: 2px 7px;
       white-space: nowrap;
     }
-    .panel p {
-      margin: 0 0 12px;
-      font-size: 15px;
+    .project p {
+      margin: 0 0 8px;
       color: var(--muted);
+      font-size: 14.5px;
     }
-    .panel p:last-child { margin-bottom: 0; }
-    .spec-list {
-      margin: 12px 0 0;
-      padding-left: 18px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    .spec-list li { margin-bottom: 6px; }
-    .notice {
-      margin-top: 14px;
-      padding: 12px 14px;
-      background: var(--navy-50);
-      border: 1px solid var(--navy-100);
+    .project p:last-child { margin-bottom: 0; }
+    .meta-note {
       font-size: 13px;
-      color: var(--navy-900);
+      color: var(--subtle);
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      margin-top: 10px;
     }
 
-    /* Corporate Table */
-    table.corp-table {
+    table.info {
       width: 100%;
       border-collapse: collapse;
       background: var(--surface);
       border: 1px solid var(--border);
       font-size: 14px;
     }
-    table.corp-table th,
-    table.corp-table td {
+    table.info th,
+    table.info td {
       text-align: left;
-      padding: 12px 16px;
+      padding: 10px 14px;
       border-bottom: 1px solid var(--border);
       vertical-align: top;
     }
-    table.corp-table th {
-      width: 240px;
+    table.info th {
+      width: 190px;
       font-family: var(--mono);
       font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
       color: var(--navy-800);
       background: var(--navy-50);
       font-weight: 600;
     }
-    table.corp-table tr:last-child th,
-    table.corp-table tr:last-child td { border-bottom: none; }
+    table.info tr:last-child th,
+    table.info tr:last-child td { border-bottom: none; }
 
-    /* Contact */
-    .contact-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-    .contact-box p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 15px;
-      max-width: 560px;
-    }
-    .btn {
-      display: inline-block;
-      background: var(--navy-900);
-      color: #ffffff;
-      padding: 10px 18px;
-      font-size: 14px;
-      font-weight: 600;
-      border: 1px solid var(--navy-900);
-      text-decoration: none;
-    }
-    .btn:hover {
-      background: var(--navy-700);
-      border-color: var(--navy-700);
-      text-decoration: none;
-    }
-
-    /* Footer */
     footer {
-      background: var(--navy-950);
-      color: var(--navy-100);
-      padding: 28px 0;
+      padding: 24px 0 36px;
       font-size: 13px;
+      color: var(--subtle);
     }
     .footer-inner {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      gap: 16px;
+      gap: 12px;
       flex-wrap: wrap;
     }
-    footer a { color: #ffffff; }
 
-    @media (max-width: 640px) {
-      .meta-cell { border-right: none; border-bottom: 1px solid var(--border); }
-      .meta-cell:last-child { border-bottom: none; }
-      table.corp-table th { width: auto; display: block; border-bottom: none; padding-bottom: 4px; }
-      table.corp-table td { display: block; padding-top: 4px; }
+    @media (max-width: 600px) {
+      table.info th { width: auto; display: block; border-bottom: none; padding-bottom: 2px; }
+      table.info td { display: block; padding-top: 2px; }
     }
   </style>
 </head>
@@ -326,183 +202,110 @@
 
   <header>
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Round Internet Money Inc. Home">
-        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <a class="brand" href="#top">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect x="1" y="1" width="30" height="30" stroke="#dce7f1" stroke-width="1.5" fill="#16324e"/>
           <circle cx="16" cy="16" r="8.5" stroke="#ffffff" stroke-width="2"/>
           <line x1="16" y1="7.5" x2="16" y2="24.5" stroke="#dce7f1" stroke-width="1.5"/>
         </svg>
-        <span>
-          <span class="brand-name">Round Internet Money Inc.</span>
-          <span class="brand-sub">Victoria, BC &middot; Canada</span>
-        </span>
+        <span class="brand-name">Round Internet Money Inc.</span>
       </a>
-      <nav aria-label="Primary Navigation">
-        <a href="#platforms">Platforms</a>
-        <a href="#principles">Principles</a>
-        <a href="#company">Corporate</a>
+      <nav aria-label="Navigation">
+        <a href="#work">Work</a>
+        <a href="#company">Company</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <div class="hero">
+    <div class="intro">
       <div class="container">
-        <p class="eyebrow">Independent Canadian Software Engineering</p>
-        <h1>Focused software systems for regulated workflows and high-reliability infrastructure.</h1>
+        <h1>Round Internet Money Inc.</h1>
         <p>
-          Round Internet Money Inc. is a federal Canadian corporation based in Victoria, British Columbia.
-          We design and operate lean, auditable software—ranging from structured document workflows
-          for Canadian legal frameworks to deterministic backend systems and developer tooling.
+          Independent software engineering company in Victoria, British Columbia.
+          Most of our work is in EVM execution systems, smart-contract security research,
+          and low-latency Go and Rust infrastructure.
         </p>
-
-        <div class="meta-strip" role="list">
-          <div class="meta-cell" role="listitem">
-            <span class="meta-label">Legal Entity</span>
-            <span class="meta-value">Round Internet Money Inc.</span>
-          </div>
-          <div class="meta-cell" role="listitem">
-            <span class="meta-label">Jurisdiction</span>
-            <span class="meta-value">Federal (CBCA &middot; 1663860-1)</span>
-          </div>
-          <div class="meta-cell" role="listitem">
-            <span class="meta-label">Headquarters</span>
-            <span class="meta-value">Victoria, British Columbia</span>
-          </div>
-          <div class="meta-cell" role="listitem">
-            <span class="meta-label">Canonical Domain</span>
-            <span class="meta-value">roundinternet.money</span>
-          </div>
-        </div>
       </div>
     </div>
 
-    <section id="platforms">
+    <section id="work">
       <div class="container">
-        <div class="section-header">
-          <h2>Active Platforms &amp; Engineering Work</h2>
-          <p>Current product development and open technical infrastructure maintained by the company.</p>
+        <h2>Engineering &amp; Research</h2>
+
+        <div class="project">
+          <div class="project-head">
+            <h3>EVM Node Extensions &amp; Market Indexing</h3>
+            <span class="status">Rust &middot; reth ExEx</span>
+          </div>
+          <p>
+            Custom Ethereum execution extensions written in Rust that read state and market events
+            directly from local node block data instead of external RPC polling.
+          </p>
         </div>
 
-        <div class="grid-2">
-          <article class="panel panel-featured">
-            <div class="panel-top">
-              <h3>BC Electronic Will Workflow Platform</h3>
-              <span class="badge">Private Staging &middot; Regulatory Review</span>
-            </div>
-            <p>
-              A guided electronic will assembly and three-party execution workflow built specifically for
-              British Columbia's electronic will provisions under the <em>Wills, Estates and Succession Act</em> (WESA).
-              Designed around strict scope boundaries, encrypted document custody, Canadian data residency,
-              and tamper-evident audit records.
-            </p>
-            <ul class="spec-list">
-              <li>Deterministic intake and eligibility gating for straightforward BC estate scenarios.</li>
-              <li>Encrypted envelope storage with integrity hashing, audit trails, and clear retention rules.</li>
-              <li>Built for review with BC estates counsel and the Law Society of British Columbia Innovation Sandbox prior to any public release.</li>
-            </ul>
-            <div class="notice">
-              <strong>Important Notice:</strong> This platform is software tooling only and does not provide legal advice
-              or legal representation. It is currently in private synthetic staging and is not yet open to the public.
-            </div>
-          </article>
-
-          <article class="panel">
-            <div class="panel-top">
-              <h3>Orbit — Developer Workflow Tooling</h3>
-              <span class="badge">Internal &amp; CLI Tooling</span>
-            </div>
-            <p>
-              A local-first command-line orchestrator for managing isolated multi-worker software sessions,
-              deterministic test checks, and clean context handoffs without leaking credentials or workspace state.
-            </p>
-          </article>
-
-          <article class="panel">
-            <div class="panel-top">
-              <h3>Data Schemas, SDKs &amp; Verification</h3>
-              <span class="badge">Go &middot; Protobuf &middot; Audit</span>
-            </div>
-            <p>
-              Standardized financial data schemas (Protobuf / Buf Schema Registry / NATS), low-latency Go API
-              and streaming clients, and deterministic source-to-bytecode verification workflows for third-party
-              software corroboration.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="principles">
-      <div class="container">
-        <div class="section-header">
-          <h2>Engineering Principles</h2>
-          <p>How we build and operate software at Round Internet Money Inc.</p>
+        <div class="project">
+          <div class="project-head">
+            <h3>Smart-Contract Security &amp; Verification</h3>
+            <span class="status">Solidity &middot; Foundry &middot; Python</span>
+          </div>
+          <p>
+            Defensive EVM exploit cataloging, Foundry invariant harnesses, and reproducible
+            source-to-bytecode verification tools for checking deployed contracts against upstream source.
+          </p>
         </div>
 
-        <div class="grid-3">
-          <div class="panel">
-            <h3>Simple Parts, Clear Failure Modes</h3>
-            <p>
-              Minimize unnecessary abstraction. Every service should have explicit boundaries,
-              deterministic state transitions, and straightforward operational recovery.
-            </p>
+        <div class="project">
+          <div class="project-head">
+            <h3>Exchange SDKs, Schemas &amp; Transport</h3>
+            <span class="status">Go &middot; Rust &middot; Protobuf &middot; NATS</span>
           </div>
-          <div class="panel">
-            <h3>Privacy &amp; Data Residency</h3>
-            <p>
-              Keep sensitive data encrypted at rest and in transit, minimize collection surface area,
-              and align regulated Canadian workloads with BC PIPA and Canadian data residency.
-            </p>
+          <p>
+            Open-source Go REST/WebSocket clients with EIP-712 signing, versioned Protobuf market-data
+            schemas on the Buf Schema Registry, lock-free shared-memory IPC, and minimal Linux
+            <code>io_uring</code> appliances.
+          </p>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <h3>Other Software</h3>
+            <span class="status">Internal &amp; Private Staging</span>
           </div>
-          <div class="panel">
-            <h3>Clarity Over Hype</h3>
-            <p>
-              Keep interfaces light, readable, and honest. Put engineering effort into correctness,
-              auditability, backend transport, and compliance rather than marketing gloss.
-            </p>
-          </div>
+          <p>
+            Internal CLI workflow tooling and a small private-staging document-assembly prototype
+            for British Columbia electronic wills under WESA (software only; not legal advice and
+            not open to the public).
+          </p>
         </div>
       </div>
     </section>
 
     <section id="company">
       <div class="container">
-        <div class="section-header">
-          <h2>Corporate &amp; Governance Information</h2>
-          <p>Public corporate identification for regulatory, legal, and counterparty verification.</p>
-        </div>
-
-        <table class="corp-table">
+        <h2>Company</h2>
+        <table class="info">
           <tbody>
             <tr>
               <th>Legal Name</th>
               <td>Round Internet Money Inc.</td>
             </tr>
             <tr>
-              <th>Incorporation Statute</th>
-              <td><em>Canada Business Corporations Act</em> (CBCA) &mdash; Federal Corporation</td>
+              <th>Incorporation</th>
+              <td>Federal (Canada Business Corporations Act) &middot; Corp. No. 1663860-1</td>
             </tr>
             <tr>
-              <th>Corporation Number</th>
-              <td>1663860-1 (Incorporated January 3, 2025)</td>
-            </tr>
-            <tr>
-              <th>Operating Location</th>
+              <th>Location</th>
               <td>Victoria, British Columbia, Canada</td>
             </tr>
             <tr>
-              <th>Privacy &amp; Compliance</th>
-              <td>
-                Committed to compliance with British Columbia's <em>Personal Information Protection Act</em> (PIPA)
-                and applicable Canadian federal corporate and privacy statutes. This website sets no advertising
-                or third-party tracking cookies.
-              </td>
+              <th>GitHub</th>
+              <td><a href="https://github.com/roundinternetmoney" rel="noopener noreferrer">github.com/roundinternetmoney</a></td>
             </tr>
             <tr>
-              <th>Public Code &amp; Documentation</th>
-              <td><a href="https://github.com/roundinternetmoney" rel="noopener noreferrer">github.com/roundinternetmoney</a></td>
+              <th>Site Policy</th>
+              <td>Static HTML. No cookies, analytics, or third-party scripts.</td>
             </tr>
           </tbody>
         </table>
@@ -511,26 +314,18 @@
 
     <section id="contact">
       <div class="container">
-        <div class="section-header">
-          <h2>Contact</h2>
-          <p>Direct inquiries regarding regulatory review, legal partnerships, or technical collaboration.</p>
-        </div>
-
-        <div class="contact-box">
-          <p>
-            For inquiries regarding Round Internet Money Inc. or our BC electronic will software review,
-            contact us directly at <strong>david@roundinternet.money</strong>.
-          </p>
-          <a class="btn" href="mailto:david@roundinternet.money">Email david@roundinternet.money</a>
-        </div>
+        <h2>Contact</h2>
+        <p style="margin:0;color:var(--muted);">
+          Email: <a href="mailto:david@roundinternet.money">david@roundinternet.money</a>
+        </p>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container footer-inner">
-      <span>&copy; 2025&ndash;2026 Round Internet Money Inc. (CBCA Corp. No. 1663860-1). All rights reserved.</span>
-      <span>Victoria, BC, Canada &middot; <a href="mailto:david@roundinternet.money">david@roundinternet.money</a></span>
+      <span>&copy; 2025&ndash;2026 Round Internet Money Inc.</span>
+      <span>Victoria, BC</span>
     </div>
   </footer>
 
