@@ -1,8 +1,0 @@
-__pycache__
-.venv/
-.vscode/
-scripts/
-.codex
-node_modules/
-server/**/*
-
